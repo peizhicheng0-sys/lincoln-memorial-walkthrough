@@ -4,14 +4,14 @@
 
 ## 下载与启动
 
-在 [R7 发布页](../../releases/tag/r7) 下载 **LincolnMemorial-Windows-R7.zip**，完整解压。双击 **01_Play_Vulkan.cmd**；若无法运行，用 **02_Play_Compatibility.cmd**，但兼容模式的反射效果会有所不同。EXE 和 PCK 请保留在同一目录。
+在 [R8 发布页](../../releases/tag/r8) 下载 **LincolnMemorial-Windows-R8-Poolwalk.zip**，完整解压。R8 改进了倒影池两侧的连续步道。[旧版 R7](../../releases/tag/r7) 保留供回退。双击 **01_Play_Vulkan.cmd**；若无法运行，用 **02_Play_Compatibility.cmd**，但兼容模式的反射效果会有所不同。EXE 和 PCK 请保留在同一目录。
 
 - WASD 移动，Shift 加速，空格切换步行／飞行，E 上升、Q 下降。
 - 1–6 切换观景点，R 回起点，F2 切天气，F4 切画质，F8 隐藏界面。
 - 推荐先按 6 到榆树步道，再沿池岸飞行。水面不能落地，请先移到陆地上方。
 - 此处发布的是 Windows 成品，不含可编辑 Blender 或 Godot 源工程。
 
-ZIP SHA-256: f5aba38bc82b57660981992730e0aeb606c67aa24aa5ff61c6f0b3cdb357eefe
+ZIP SHA-256: 1c924b285274ca15551963d84f7e8f1960f2df3a6662ff5462c6d7be8be04f7c
 
 ## 素材署名
 
